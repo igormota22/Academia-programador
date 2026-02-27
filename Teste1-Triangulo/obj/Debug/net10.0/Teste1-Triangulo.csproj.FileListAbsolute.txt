@@ -1,0 +1,14 @@
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\bin\Debug\net10.0\Teste1-Triangulo.exe
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\bin\Debug\net10.0\Teste1-Triangulo.deps.json
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\bin\Debug\net10.0\Teste1-Triangulo.runtimeconfig.json
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\bin\Debug\net10.0\Teste1-Triangulo.dll
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\bin\Debug\net10.0\Teste1-Triangulo.pdb
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.AssemblyInfoInputs.cache
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.AssemblyInfo.cs
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.csproj.CoreCompileInputs.cache
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.dll
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\refint\Teste1-Triangulo.dll
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.pdb
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\Teste1-Triangulo.genruntimeconfig.cache
+C:\Users\igorm\Desktop\Academia Progamador\Teste1-Triangulo\obj\Debug\net10.0\ref\Teste1-Triangulo.dll

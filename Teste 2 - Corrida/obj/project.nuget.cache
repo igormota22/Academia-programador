@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "LNA1QmYJon0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\igorm\\Desktop\\Academia Progamador\\Teste 2 - Corrida\\Teste 2 - Corrida.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\igorm\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.1\\microsoft.netcore.platforms.1.1.1.nupkg.sha512",
+    "C:\\Users\\igorm\\.nuget\\packages\\microsoft.netcore.targets\\1.1.3\\microsoft.netcore.targets.1.1.3.nupkg.sha512",
+    "C:\\Users\\igorm\\.nuget\\packages\\system.runtime.extensions\\4.3.1\\system.runtime.extensions.4.3.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Runtime.Extensions não será podado. Considere remover este pacote das dependências, pois\u00A0ele provavelmente é desnecessário.",
+      "projectPath": "C:\\Users\\igorm\\Desktop\\Academia Progamador\\Teste 2 - Corrida\\Teste 2 - Corrida.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\igorm\\Desktop\\Academia Progamador\\Teste 2 - Corrida\\Teste 2 - Corrida.csproj",
+      "libraryId": "System.Runtime.Extensions",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

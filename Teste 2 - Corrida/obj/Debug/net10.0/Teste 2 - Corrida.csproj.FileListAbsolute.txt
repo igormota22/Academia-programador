@@ -1,0 +1,14 @@
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.AssemblyInfoInputs.cache
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.AssemblyInfo.cs
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.csproj.CoreCompileInputs.cache
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\bin\Debug\net10.0\Teste 2 - Corrida.exe
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\bin\Debug\net10.0\Teste 2 - Corrida.deps.json
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\bin\Debug\net10.0\Teste 2 - Corrida.runtimeconfig.json
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\bin\Debug\net10.0\Teste 2 - Corrida.dll
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\bin\Debug\net10.0\Teste 2 - Corrida.pdb
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.dll
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\refint\Teste 2 - Corrida.dll
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.pdb
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\Teste 2 - Corrida.genruntimeconfig.cache
+C:\Users\igorm\Desktop\Academia Progamador\Teste 2 - Corrida\obj\Debug\net10.0\ref\Teste 2 - Corrida.dll
